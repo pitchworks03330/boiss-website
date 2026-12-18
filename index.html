@@ -24,6 +24,9 @@ location.replace((id&&map[id])||'./');})();
 <title>特定非営利活動法人 小笠原海洋島研究会（BOISS）｜小笠原の海ごみ回収・希少昆虫の保全・環境教育</title>
 <meta name="description" content="小笠原諸島・父島を拠点に、海ごみの回収・調査、固有の希少昆虫の保全、子どもたちへの環境教育に取り組むNPO法人。企業・行政・学校との協働プロジェクトのご相談を受け付けています。">
 <link rel="canonical" href="https://ogasawara-boiss.jp/">
+<link rel="alternate" hreflang="ja" href="https://ogasawara-boiss.jp/">
+<link rel="alternate" hreflang="en" href="https://ogasawara-boiss.jp/en/">
+<link rel="alternate" hreflang="x-default" href="https://ogasawara-boiss.jp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="特定非営利活動法人 小笠原海洋島研究会（BOISS）">
 <meta property="og:title" content="特定非営利活動法人 小笠原海洋島研究会（BOISS）｜小笠原の海ごみ回収・希少昆虫の保全・環境教育">
@@ -105,6 +108,8 @@ header[style*="position: sticky"]{padding:10px 16px !important}
 header img{height:40px !important}
 header nav{gap:10px !important}
 header nav > a.btn{padding:10px 14px !important;font-size:12px !important}
+header nav > a.btn.g-lang{padding:8px 9px !important;font-size:11px !important}
+@media (max-width:420px){header img{height:34px !important}header nav{gap:6px !important}header nav > a.btn{padding:9px 10px !important;font-size:11.5px !important}header nav > button{width:38px !important;height:38px !important}}
 header nav > button{width:42px !important;height:42px !important}
 [style*="repeat(12, minmax(0, 1fr))"]{grid-template-columns:minmax(0,1fr) !important;row-gap:28px !important}
 [style*="repeat(12, minmax(0, 1fr))"] > *{grid-column:1 / -1 !important;margin-top:0 !important}
@@ -484,6 +489,7 @@ body{--scroll-y:0}
 <a href="#activities" style="text-decoration: none; color: #131A38">活動内容</a>
 <a href="#projects" style="text-decoration: none; color: #131A38">活動実績</a>
 <a href="#topics" style="text-decoration: none; color: #131A38">トピックス</a>
+<a class="btn g-lang" href="en/" hreflang="en" lang="en" title="English" style="text-decoration:none;color:#131A38;border:1px solid #131A38;border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;letter-spacing:.06em">EN</a>
 <a class="btn btn-dark" href="#companies" style="text-decoration: none; background: #131A38; color: #F3EFE6; padding: 12px 20px; border-radius: 999px">企業のみなさまへ</a>
 <button aria-label="メニューを開く" data-menu-toggle="" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #131A38; background: transparent; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px" type="button">
 <span style="display: block; width: 18px; height: 2px; background: #131A38"></span>
@@ -544,6 +550,11 @@ body{--scroll-y:0}
 <span class="en" style="font-size: 14px; opacity: 0.7">07</span>
 <span style="font-size: 24px; font-weight: 700">お問い合わせ</span>
 <span class="en" style="font-size: 13px; letter-spacing: 0.14em; opacity: 0.7">CONTACT</span>
+</a>
+<a class="navlink" data-menu-close="" href="en/" hreflang="en" lang="en" style="display: grid; grid-template-columns: 64px 1fr auto; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(243,239,230,0.2)">
+<span class="en" style="font-size: 14px; opacity: 0.7">EN</span>
+<span style="font-size: 24px; font-weight: 700">English</span>
+<span class="en" style="font-size: 13px; letter-spacing: 0.14em; opacity: 0.7">ENGLISH SITE</span>
 </a>
 <span class="en" style="margin-top: 22px; font-size: 12px; letter-spacing: 0.24em; opacity: 0.6">ACTIVITY PAGES ／ 活動の詳しいページ</span>
 <a class="navlink" data-menu-close="" href="insects.html" style="display: grid; grid-template-columns: 64px 1fr auto; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: 1px solid rgba(243,239,230,0.12)">
@@ -1252,6 +1263,7 @@ body{--scroll-y:0}
 <a class="navlink" href="insects.html" style="display: flex; gap: 14px"><span class="en" style="opacity: 0.6">—</span>希少昆虫の保全</a>
 <a class="navlink" href="chisan.html" style="display: flex; gap: 14px"><span class="en" style="opacity: 0.6">—</span>地産地消</a>
 <a class="navlink" href="sports.html" style="display: flex; gap: 14px"><span class="en" style="opacity: 0.6">—</span>ネイチャースポーツ</a>
+<a class="navlink" href="en/" hreflang="en" lang="en" style="display: flex; gap: 14px"><span class="en" style="opacity: 0.6">EN</span>English</a>
 </nav>
 </div>
 <div style="display: flex; justify-content: space-between; font-size: 12px; opacity: 0.7; border-top: 1px solid rgba(243,239,230,0.2); padding-top: 24px">
