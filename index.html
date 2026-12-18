@@ -21,12 +21,12 @@ var map={'9':'./#about','22':'./#activities','30':'chisan.html','32':'./#contact
 location.replace((id&&map[id])||'./');})();
 </script>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>特定非営利活動法人 小笠原海洋島研究会（BOISS）</title>
+<title>特定非営利活動法人 小笠原海洋島研究会（BOISS）｜小笠原の海ごみ回収・希少昆虫の保全・環境教育</title>
 <meta name="description" content="小笠原諸島・父島を拠点に、海ごみの回収・調査、固有の希少昆虫の保全、子どもたちへの環境教育に取り組むNPO法人。企業・行政・学校との協働プロジェクトのご相談を受け付けています。">
 <link rel="canonical" href="https://ogasawara-boiss.jp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="特定非営利活動法人 小笠原海洋島研究会（BOISS）">
-<meta property="og:title" content="特定非営利活動法人 小笠原海洋島研究会（BOISS）">
+<meta property="og:title" content="特定非営利活動法人 小笠原海洋島研究会（BOISS）｜小笠原の海ごみ回収・希少昆虫の保全・環境教育">
 <meta property="og:description" content="小笠原諸島・父島を拠点に、海ごみの回収・調査、固有の希少昆虫の保全、子どもたちへの環境教育に取り組むNPO法人。企業・行政・学校との協働プロジェクトのご相談を受け付けています。">
 <meta property="og:url" content="https://ogasawara-boiss.jp/">
 <meta property="og:image" content="https://ogasawara-boiss.jp/images/og-image.png">
@@ -470,6 +470,7 @@ body{--scroll-y:0}
 @media(max-width:768px){.guide-section{padding:64px 20px 24px}.guide-head{margin-bottom:24px}.guide-head h2{font-size:24px}.guide-label{font-size:12px;letter-spacing:.2em}.guide-grid{grid-template-columns:1fr 1fr;gap:12px}.guide-card{padding:20px 16px}.guide-icon{width:42px;height:42px}.guide-ja{font-size:16px}.guide-desc{display:none}.guide-cta{font-size:12px;padding-top:10px;margin-top:8px}}
 @media(max-width:380px){.guide-grid{grid-template-columns:1fr}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "特定非営利活動法人 小笠原海洋島研究会", "alternateName": ["BOISS", "Bonin Oceanic Island Studies Society"], "url": "https://ogasawara-boiss.jp/", "logo": "https://ogasawara-boiss.jp/images/img-02.jpg", "foundingDate": "2008", "email": "info@ogasawara-boiss.jp", "telephone": "+81-4998-2-3312", "address": {"@type": "PostalAddress", "postalCode": "100-2101", "addressRegion": "東京都", "addressLocality": "小笠原村", "streetAddress": "父島字奥村9番5 せーれー館", "addressCountry": "JP"}, "sameAs": ["https://www.instagram.com/boiss_ogasawara/", "https://www.facebook.com/ogasawaraboiss/", "https://www.npo-homepage.go.jp/npoportal/detail/013006956"]}</script>
 </head>
 <body>
 <div class="root" style="width: 100%; min-width: 1200px; background: #F3EFE6; position: relative">
@@ -1209,7 +1210,7 @@ body{--scroll-y:0}
 <div class="form-field"><label for="name">お名前 *</label><input autocomplete="name" id="name" name="お名前" required=""/></div>
 <div class="form-field"><label for="email">メールアドレス *</label><input autocomplete="email" id="email" name="メールアドレス" required="" type="email"/></div>
 <div class="form-field"><label for="tel">電話番号</label><input autocomplete="tel" id="tel" name="電話番号" type="tel"/></div>
-<div class="form-field"><label for="type">ご相談の種類 *</label><select id="type" name="ご相談の種類" required=""><option value="">選択してください</option><option>協働環境プロジェクト</option><option>現地調査・フィールドワーク</option><option>環境教育・研修</option><option>協賛・共同発信</option><option>寄付・支援について</option><option>取材・その他</option></select></div>
+<input type="hidden" name="参照元ページ" id="from-page" value=""/><div class="form-field"><label for="type">ご相談の種類 *</label><select id="type" name="ご相談の種類" required=""><option value="">選択してください</option><option>協働環境プロジェクト</option><option>現地調査・フィールドワーク</option><option>環境教育・研修</option><option>協賛・共同発信</option><option>寄付・支援について</option><option>取材・その他</option></select></div>
 <div class="form-field"><label for="scale">人数・規模</label><input id="scale" name="人数・規模" placeholder="例：社員20名、学生35名"/></div>
 <div class="form-field"><label for="period">希望時期</label><input id="period" name="希望時期" placeholder="例：2027年6月頃"/></div>
 <div class="form-field"><label for="place">希望場所・島</label><input id="place" name="希望場所・島" placeholder="未定でも構いません"/></div>
@@ -1671,12 +1672,17 @@ f.addEventListener('submit',function(e){
   ['会社・団体名','お名前','メールアドレス','電話番号','ご相談の種類','人数・規模','希望時期','希望場所・島'].forEach(function(n){lines.push('■'+n+'：'+(get(n)||'—'));});
   lines.push('','■ご相談内容',get('ご相談内容'));
   var subject='【ご相談】'+(get('ご相談の種類')||'お問い合わせ')+'／'+(get('会社・団体名')||get('お名前'));
-  location.href='mailto:'+TO+'?cc='+encodeURIComponent(CC)+'&subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+  if(get('参照元ページ'))lines.push('','■参照元ページ：'+get('参照元ページ'));
+  var href='mailto:'+TO+'?cc='+encodeURIComponent(CC)+'&subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\n'));
+  if(window.gtag)gtag('event','generate_lead',{inquiry_type:get('ご相談の種類')||'(未選択)',source_page:get('参照元ページ')||'top'});
+  var a=document.createElement('a');a.href=href;a.style.display='none';document.body.appendChild(a);a.click();
+  setTimeout(function(){location.href='thanks.html?type='+encodeURIComponent(get('ご相談の種類')||'')+'&from='+encodeURIComponent(get('参照元ページ')||'top');},1500);
   var note=document.getElementById('form-note'); if(note){note.textContent='メールアプリを開きました。送信まで完了したらお問い合わせ完了です。開かない場合は '+TO+' へ直接お送りください。';note.style.color='#1A7A43';note.style.fontWeight='700';}
 });
 })();
 </script>
 <script>
+(function(){var fm=location.search.match(/[?&]from=([^&#]+)/),fp=document.getElementById('from-page');if(fp){fp.value=fm?decodeURIComponent(fm[1]):(document.referrer&&document.referrer.indexOf(location.host)>-1&&location.host?document.referrer.split('/').pop():'');}})();
 (function(){var m=location.search.match(/[?&]inq=([^&#]+)/);if(m){var sel=document.getElementById('type'),v=decodeURIComponent(m[1]);if(sel&&[].some.call(sel.options,function(o){return o.value===v||o.text===v;}))sel.value=v;}})();
 document.querySelectorAll('.guide-card[data-inquiry]').forEach(function(a){a.addEventListener('click',function(){var sel=document.getElementById('type');if(sel){sel.value=a.getAttribute('data-inquiry');}});});
 </script>
