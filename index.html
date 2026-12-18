@@ -454,26 +454,35 @@ body{--scroll-y:0}
 .activity-more span{transition:transform .25s}
 </style>
 <style id="guide-style">
-.guide-section{padding:96px 80px 40px;background:#F3EFE6}
-.guide-head{display:flex;flex-direction:column;gap:14px;margin:0 auto 40px;max-width:1180px}
-.guide-label{font-size:14px;letter-spacing:.3em;color:#1A7A43;font-weight:800}
-.guide-head h2{margin:0;font-size:34px;line-height:1.4;color:#131A38}
-.guide-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1180px;margin:0 auto}
-.guide-card{position:relative;display:flex;flex-direction:column;gap:8px;padding:28px 24px 26px;background:#fff;border:1px solid #D9D1BF;border-radius:10px;text-decoration:none;color:#131A38;overflow:hidden;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
-.guide-card::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--gc)}
-.guide-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(19,26,56,.10);border-color:#C9BFA9;color:#131A38}
-.guide-biz{--gc:#17236A}.guide-school{--gc:#1A7A43}.guide-data{--gc:#2C6A80}.guide-heart{--gc:#C9732E}
-.guide-icon{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--gc) 10%,#fff);color:var(--gc);margin-bottom:8px}
-.guide-en{font-size:11px;letter-spacing:.22em;font-weight:800;color:var(--gc)}
-.guide-ja{font-size:20px;font-weight:700;line-height:1.45}
-.guide-sub{font-size:13px;color:#5E5A50;font-weight:700}
-.guide-desc{font-size:13.5px;line-height:1.9;color:#3A4A50;margin-top:4px;flex-grow:1}
-.guide-cta{margin-top:12px;font-size:13.5px;font-weight:700;color:var(--gc);border-top:1px solid #ECE6D8;padding-top:14px}
-.guide-cta span{display:inline-block;transition:transform .25s}
-.guide-card:hover .guide-cta span{transform:translateX(4px)}
-@media(max-width:1100px){.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:768px){.guide-section{padding:64px 20px 24px}.guide-head{margin-bottom:24px}.guide-head h2{font-size:24px}.guide-label{font-size:12px;letter-spacing:.2em}.guide-grid{grid-template-columns:1fr 1fr;gap:12px}.guide-card{padding:20px 16px}.guide-icon{width:42px;height:42px}.guide-ja{font-size:16px}.guide-desc{display:none}.guide-cta{font-size:12px;padding-top:10px;margin-top:8px}}
-@media(max-width:380px){.guide-grid{grid-template-columns:1fr}}
+.guide-section{padding:72px 80px 24px;background:#F3EFE6}
+.guide-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin:0 0 22px;padding-bottom:16px;border-bottom:1px solid #131A38}
+.guide-label{font-size:14px;letter-spacing:.3em}
+.guide-head h2{margin:0;font-size:20px;line-height:1.5;font-weight:800;color:#131A38}
+.guide-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.guide-card{display:grid;grid-template-rows:auto auto 1fr auto;gap:6px;padding:6px 28px 10px;text-decoration:none;color:#131A38;border-left:1px solid #C9BFA9;transition:color .3s}
+.guide-card:first-child{border-left:0;padding-left:0}
+.guide-card:last-child{padding-right:0}
+.guide-en{font-size:12px;letter-spacing:.2em;font-weight:800;color:#1A7A43}
+.guide-ja{font-size:20px;font-weight:700;line-height:1.5}
+.guide-desc{font-size:13px;line-height:1.85;color:#3A4A50}
+.guide-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;font-size:13px;font-weight:700}
+.guide-cta i{font-style:normal;width:34px;height:34px;flex:none;border:1px solid #131A38;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;transition:background .3s,color .3s,transform .3s}
+.guide-card:hover .guide-ja{color:#1A7A43}
+.guide-card:hover .guide-cta i{background:#131A38;color:#F3EFE6;transform:translateX(4px)}
+@media(max-width:1100px){.guide-grid{grid-template-columns:1fr 1fr}.guide-card:nth-child(3){border-left:0;padding-left:0}.guide-card{padding-bottom:22px}}
+@media(max-width:768px){
+.guide-section{padding:40px 20px 8px!important}
+.guide-head{flex-direction:column;align-items:flex-start;gap:4px;margin-bottom:4px;padding-bottom:10px}
+.guide-label{font-size:11px;letter-spacing:.22em}
+.guide-head h2{font-size:16px}
+.guide-grid{grid-template-columns:1fr}
+.guide-card{grid-template-columns:7.2em 1fr 30px;grid-template-rows:auto;align-items:center;gap:10px;padding:12px 0!important;border-left:0;border-bottom:1px solid #D9D1BF}
+.guide-en{font-size:10px;letter-spacing:.14em}
+.guide-ja{font-size:15px}
+.guide-desc{display:none}
+.guide-cta{margin:0;justify-content:flex-end}.guide-cta b{display:none}
+.guide-cta i{width:28px;height:28px;font-size:12px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "特定非営利活動法人 小笠原海洋島研究会", "alternateName": ["BOISS", "Bonin Oceanic Island Studies Society"], "url": "https://ogasawara-boiss.jp/", "logo": "https://ogasawara-boiss.jp/images/img-02.jpg", "foundingDate": "2008", "email": "info@ogasawara-boiss.jp", "telephone": "+81-4998-2-3312", "address": {"@type": "PostalAddress", "postalCode": "100-2101", "addressRegion": "東京都", "addressLocality": "小笠原村", "streetAddress": "父島字奥村9番5 せーれー館", "addressCountry": "JP"}, "sameAs": ["https://www.instagram.com/boiss_ogasawara/", "https://www.facebook.com/ogasawaraboiss/", "https://www.npo-homepage.go.jp/npoportal/detail/013006956"]}</script>
 </head>
@@ -617,41 +626,33 @@ body{--scroll-y:0}
 <!-- GUIDE -->
 <section id="guide" class="guide-section" aria-labelledby="guide-title">
 <div class="guide-head">
+<h2 id="guide-title">目的にあわせて、ご案内します。</h2>
 <span class="en guide-label">GUIDE ／ 目的別のご案内</span>
-<h2 class="min" id="guide-title">目的にあわせて、ご案内します。</h2>
 </div>
 <div class="guide-grid">
 <a class="guide-card guide-biz" href="companies.html">
-<span class="guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>
 <span class="en guide-en">FOR COMPANIES</span>
 <span class="guide-ja">企業・団体の方へ</span>
-<span class="guide-sub">研修・CSR・ワーケーション</span>
 <span class="guide-desc">社員研修やCSR活動、ワーケーションを小笠原のフィールドで。目的に合わせて現地調整から実施まで一緒に組み立てます。</span>
-<span class="guide-cta">企業・団体向けのご案内を見る <span aria-hidden="true">→</span></span>
+<span class="guide-cta"><b>企業・団体向けのご案内を見る</b><i aria-hidden="true">→</i></span>
 </a>
 <a class="guide-card guide-school" href="#contact" data-inquiry="環境教育・研修">
-<span class="guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span>
 <span class="en guide-en">FOR SCHOOLS</span>
 <span class="guide-ja">学校・教育旅行の方へ</span>
-<span class="guide-sub">授業・修学旅行・フィールド実習</span>
 <span class="guide-desc">海岸清掃やレクチャーを組み合わせ、海ごみや固有の生きものを「自分事」として学べるプログラムをご提案します。</span>
-<span class="guide-cta">教育プログラムを相談する <span aria-hidden="true">→</span></span>
+<span class="guide-cta"><b>教育プログラムを相談する</b><i aria-hidden="true">→</i></span>
 </a>
 <a class="guide-card guide-data" href="data.html">
-<span class="guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
 <span class="en guide-en">FOR RESEARCH</span>
 <span class="guide-ja">データで調べる</span>
-<span class="guide-sub">海ごみの回収・調査</span>
-<span class="guide-desc">2009年度からの海ごみ回収量や品目内訳、マイクロプラスチック調査の実績を数字で紹介しています。</span>
-<span class="guide-cta">データを見る <span aria-hidden="true">→</span></span>
+<span class="guide-desc">2009年度からの海ごみ回収量やマイクロプラスチック調査の実績、公的資料と論文の数値（小笠原データバンク）を紹介しています。</span>
+<span class="guide-cta"><b>データを見る</b><i aria-hidden="true">→</i></span>
 </a>
 <a class="guide-card guide-heart" href="#contact" data-inquiry="寄付・支援について">
-<span class="guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
 <span class="en guide-en">SUPPORT US</span>
 <span class="guide-ja">寄付で応援する</span>
-<span class="guide-sub">島の自然を守る活動を支える</span>
 <span class="guide-desc">海ごみの回収や希少昆虫の保全は、皆さまのご支援に支えられています。ご寄付・ご支援のご相談をお待ちしています。</span>
-<span class="guide-cta">寄付について問い合わせる <span aria-hidden="true">→</span></span>
+<span class="guide-cta"><b>寄付について問い合わせる</b><i aria-hidden="true">→</i></span>
 </a>
 </div>
 </section>
