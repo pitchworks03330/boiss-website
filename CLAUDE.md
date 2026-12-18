@@ -2,6 +2,14 @@
 
 静的HTMLサイト（GitHub Pages、https://ogasawara-boiss.jp）。main に push すると公開される。
 
+## 最優先：HPの元になる記録（必ず守る）
+- HPの元になる記録は、次のフォルダ（Obsidian）にある。
+  `/Users/minamide/Library/Mobile Documents/iCloud~md~obsidian/Documents/データバンク`
+- 作業を始める前に、最初に `0 HPづくりの決まり.md` を読み、その決まりに従う。
+- HPは、このフォルダの記録だけを元に作る。記録にないことは書かない。
+- このフォルダを読めない環境で作業するときは、推測で書かず、記録を読める状態にしてから作業する。
+- このファイルの他の決まりと食い違うときは、`0 HPづくりの決まり.md` を優先する。
+
 ## 進め方
 - 公開前にプレビュー（PC 1280px／スマホ 390px のスクリーンショット）を見せ、了承を得てから main に push する。
 - 下書きは別ブランチ（例：`databank`）で作り、push しておく。
