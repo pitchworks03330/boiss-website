@@ -609,13 +609,13 @@ body{--scroll-y:0}
 <h2 class="min" id="guide-title">目的にあわせて、ご案内します。</h2>
 </div>
 <div class="guide-grid">
-<a class="guide-card guide-biz" href="#companies">
+<a class="guide-card guide-biz" href="companies.html">
 <span class="guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span>
 <span class="en guide-en">FOR COMPANIES</span>
 <span class="guide-ja">企業・団体の方へ</span>
 <span class="guide-sub">研修・CSR・ワーケーション</span>
 <span class="guide-desc">社員研修やCSR活動、ワーケーションを小笠原のフィールドで。目的に合わせて現地調整から実施まで一緒に組み立てます。</span>
-<span class="guide-cta">連携メニューを見る <span aria-hidden="true">→</span></span>
+<span class="guide-cta">企業・団体向けのご案内を見る <span aria-hidden="true">→</span></span>
 </a>
 <a class="guide-card guide-school" href="#contact" data-inquiry="環境教育・研修">
 <span class="guide-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span>
@@ -940,6 +940,7 @@ body{--scroll-y:0}
 <span style="background:#F3EFE6;padding:9px 13px;border-radius:999px">共同研究</span><span style="background:#F3EFE6;padding:9px 13px;border-radius:999px">CSR・社員研修</span><span style="background:#F3EFE6;padding:9px 13px;border-radius:999px">教育連携</span><span style="background:#F3EFE6;padding:9px 13px;border-radius:999px">協賛・共同発信</span>
 </div>
 <a class="btn btn-dark" href="#contact" style="margin-top:30px;align-self:flex-start;text-decoration:none;background:#1A7A43;color:#fff;padding:19px 30px;border-radius:999px;font-weight:700;display:flex;gap:12px;align-items:center">小笠原での連携を相談する <span class="arrow">→</span></a>
+<a href="companies.html" style="margin-top:14px;align-self:flex-start;font-weight:700;color:#1A7A43;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px">プログラム・事例・よくあるご質問を見る →</a>
 </div>
 <div class="collab-cases">
 <a class="case-mini motion-reveal" href="https://www.sumida-aquarium.com/column/lxm-lzgbzgtm/" rel="noopener" target="_blank"><span class="case-type">COMPANY × FIELD</span><strong>すみだ水族館 × 聟島</strong><span>無人島で1泊2日の海岸清掃。行政機関とも連携し、13㎥の漂着ごみを回収。</span></a>
@@ -1676,6 +1677,7 @@ f.addEventListener('submit',function(e){
 })();
 </script>
 <script>
+(function(){var m=location.search.match(/[?&]inq=([^&#]+)/);if(m){var sel=document.getElementById('type'),v=decodeURIComponent(m[1]);if(sel&&[].some.call(sel.options,function(o){return o.value===v||o.text===v;}))sel.value=v;}})();
 document.querySelectorAll('.guide-card[data-inquiry]').forEach(function(a){a.addEventListener('click',function(){var sel=document.getElementById('type');if(sel){sel.value=a.getAttribute('data-inquiry');}});});
 </script>
 </body>
