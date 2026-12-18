@@ -1676,6 +1676,7 @@ f.addEventListener('submit',function(e){
 })();
 </script>
 <script>
+(function(){var m=location.search.match(/[?&]inq=donate/);if(m){var sel=document.getElementById('type');if(sel)sel.value='寄付・支援について';}})();
 document.querySelectorAll('.guide-card[data-inquiry]').forEach(function(a){a.addEventListener('click',function(){var sel=document.getElementById('type');if(sel){sel.value=a.getAttribute('data-inquiry');}});});
 </script>
 </body>
