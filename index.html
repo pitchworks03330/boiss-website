@@ -17,7 +17,7 @@
 /* 旧サイト（WordPress）のURL ?page_id=○○ を新しいページへ案内 */
 (function(){var q=location.search;if(!/[?&](page_id|p|cat)=/.test(q))return;
 var m=q.match(/[?&]page_id=(\d+)/),id=m&&m[1];
-var map={'9':'./#about','22':'./#activities','30':'chisan.html','32':'./#contact','38':'./#supporters','396':'insects.html#dragonfly','412':'insects.html#hanmyo','425':'insects.html#zoumushi',
+var map={'9':'./#about','22':'./#activities','30':'chisan.html','32':'./#contact','38':'./#supporters','396':'tonbo.html','412':'hanmyo.html','425':'zoumushi.html',
 '24':'data.html','26':'insects.html','28':'./#activities','34':'./#contact','168':'data.html','240':'sports.html','354':'./#activities','417':'insects.html#hanabachi'};
 location.replace((id&&map[id])||'./');})();
 </script>

@@ -9,6 +9,9 @@
 - [小笠原データバンク](https://ogasawara-boiss.jp/databank.html): 公的資料と査読付き論文の数値だけを出典つきでまとめたページ群と、その作り方のルール
 - [小笠原の海ごみとマイクロプラスチック](https://ogasawara-boiss.jp/databank-umigomi.html): 東京都の計画による回収量（2013〜2023年度、年9〜23トン）、漂着物の材質・産業別・国別の割合、アオウミガメの産卵浜の砂と消化管のプラスチック（Kobayashi et al. 2025、Fujitani et al. 2026、Fukuoka et al. 2024）
 - [希少昆虫の保全](https://ogasawara-boiss.jp/insects.html): 固有トンボ類・オガサワラハンミョウ・固有ハナバチ類・チチジマヒメカタゾウムシの調査と保全
+- [小笠原固有トンボ類の保全](https://ogasawara-boiss.jp/tonbo.html): 生息調査、人工トンボ池の設置と整備、シュロガヤツリの駆除
+- [オガサワラハンミョウの保全](https://ogasawara-boiss.jp/hanmyo.html): 生息数記録、長時間カメラによる生態調査、生息環境の改善
+- [チチジマヒメカタゾウムシの保全](https://ogasawara-boiss.jp/zoumushi.html): ヒメカタゾウムシ類の一覧（和名・学名・分布）と、保護ネットの試作
 - [地産地消](https://ogasawara-boiss.jp/chisan.html): 小笠原の月桃から作る蒸留水「Awapuhi Water」
 - [ネイチャースポーツ](https://ogasawara-boiss.jp/sports.html): 父島でのトレイルランニングの講習会とクリーンナップ活動
 - [English](https://ogasawara-boiss.jp/en/): 英語版の団体紹介（活動内容・実績・連携・連絡先）
