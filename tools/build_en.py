@@ -65,6 +65,7 @@ s=s.replace('<span class="en" style="font-size: 14px; opacity: 0.7">EN</span>','
 s=s.replace('English</span>','日本語</span>').replace('ENGLISH SITE','JAPANESE SITE')
 s=s.replace('href="en/" hreflang="en" lang="en" style="display: flex; gap: 14px"><span class="en" style="opacity: 0.6">EN</span>English</a>','href="../" hreflang="ja" lang="ja" style="display: flex; gap: 14px"><span class="en" style="opacity: 0.6">JP</span>日本語サイト</a>')
 s=s.replace('</head>','<style id="en-fixes">@media(max-width:768px){#top h1{font-size:30px !important}#top h1 .nw{white-space:normal !important}}@media(max-width:390px){#top h1{font-size:27px !important}}</style>\n</head>',1)
+s=s.replace('</a>、<a ','</a>, <a ')
 open(R+'en/index.html','w',encoding='utf-8').write(s)
 print('missing',len(missing)); [print(' ',m[:120]) for m in missing]
 print('leftover en/ links',s.count('href="en/'))
