@@ -11,6 +11,7 @@
 - [小笠原の気温・降水量・海面水温](https://ogasawara-boiss.jp/databank-kikou.html): 父島の年平均気温と年降水量（1969〜2025年）、平年値（年平均23.4℃、年降水量1,296.1mm）、NOAAによる海面水温とサンゴ礁の熱の指標DHW
 - [小笠原諸島の世界自然遺産と固有種](https://ogasawara-boiss.jp/databank-isan.html): 登録の概要（2011年、基準ix）、固有種の数と割合（維管束植物161種・36.5%など）、国内希少野生動植物種、IUCNの2025年評価
 - [小笠原の人口・来島者数・航路](https://ogasawara-boiss.jp/databank-jinko.html): 父島・母島の人口（令和7年度末2,308人）、入り込み客数（令和7年度27,795人）、おがさわら丸（片道24時間）
+- [小笠原の雨・風・波の日数](https://ogasawara-boiss.jp/databank-tenkou.html): 父島で1mm以上の雨が降った日数（1969〜2025年、2025年127日）、日最大風速10m/s以上の日数、NOAAの波のモデルによる父島近海の波高2.5m超の日の割合
 - [海ごみと環境教育](https://ogasawara-boiss.jp/umigomi.html): 無人島を含む海岸清掃、マイクロプラスチックの回収、小中学生・大学生とのビーチクリーンと授業の記録
 - [希少昆虫の保全](https://ogasawara-boiss.jp/insects.html): 固有トンボ類・オガサワラハンミョウ・固有ハナバチ類・チチジマヒメカタゾウムシの調査と保全
 - [小笠原固有トンボ類の保全](https://ogasawara-boiss.jp/tonbo.html): 生息調査、人工トンボ池の設置と整備、シュロガヤツリの駆除
