@@ -37,12 +37,11 @@
     var t=el.firstChild; if(!t||t.nodeType!==3) return;
     var m=t.nodeValue.match(/^(\D*)([\d,]+(?:\.\d+)?)(.*)$/); if(!m) return;
     el._dm={node:t,pre:m[1],post:m[3],to:parseFloat(m[2].replace(/,/g,'')),dec:(m[2].split('.')[1]||'').length,comma:m[2].indexOf(',')>-1};
-    t.nodeValue=m[1]+(0).toFixed(el._dm.dec)+m[3];
   });
   onView(nums.filter(function(e){return e._dm;}),function(el){
-    var d=el._dm; if(d.done) return; d.done=true; var t0=null,dur=1400;
+    var d=el._dm; if(d.done) return; d.done=true; var t0=null,dur=1400; d.node.nodeValue=d.pre+(0).toFixed(d.dec)+d.post;
     function fmt(v){var s=v.toFixed(d.dec);return d.comma?Number(s).toLocaleString('en-US',{minimumFractionDigits:d.dec}):s;}
-    function step(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);d.node.nodeValue=d.pre+fmt(d.to*e)+d.post;if(p<1)requestAnimationFrame(step);}
+    function step(ts){if(!t0)t0=ts;var p=Math.max(0,Math.min(1,(ts-t0)/dur)),e=1-Math.pow(1-p,3);d.node.nodeValue=d.pre+fmt(d.to*e)+d.post;if(p<1)requestAnimationFrame(step);}
     requestAnimationFrame(step);
   });
   // 表の行・要点・カードを順番に表示
