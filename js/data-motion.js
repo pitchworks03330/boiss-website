@@ -16,9 +16,12 @@
   document.head.appendChild(css);
   document.documentElement.classList.add('dm');
   function onView(els,fn){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fn(e.target);io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});
+    var seen=false;
+    var io=new IntersectionObserver(function(es){seen=true;es.forEach(function(e){if(e.isIntersecting||e.boundingClientRect.bottom<0){fn(e.target);io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});
     els.forEach(function(el){io.observe(el);});
-    setTimeout(function(){els.forEach(function(el){fn(el);});},6000); // 念のため最後は必ず表示
+    function all(){els.forEach(function(el){fn(el);});}
+    setTimeout(function(){if(!seen)all();},6000); // 監視が働かないときだけ、まとめて表示
+    window.addEventListener('beforeprint',all);   // 印刷のときは全部表示
   }
   // 棒グラフ
   var charts=[].slice.call(document.querySelectorAll('.chart'));

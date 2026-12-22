@@ -297,87 +297,8 @@ figure:hover .photo img{transform:scale(1.025)}
 .db-card p{margin:0;font-size:13.5px;line-height:1.8;color:#3A4A50}
 .db-card.soon{background:transparent;border-style:dashed;color:#5E5A50}
 @media(max-width:768px){.db-sec{padding:40px 0}.db-sec h2{font-size:20px}.db-cards{grid-template-columns:1fr}.db-tbl{font-size:13px}}
-
-/* ---- 2026-12 試作：雨・風・波 ---- */
-.hx{padding-bottom:40px}
-.hx .hero-head{margin-bottom:16px}
-.hx .hero-photo img{height:auto;aspect-ratio:21/8;object-position:center 60%}
-.nums{padding:8px 0 24px}
-.nums-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid #C9BFA9}
-.nums-list li{padding:26px 28px 24px;display:flex;flex-direction:column;gap:8px}
-.nums-list li+li{border-left:1px solid #C9BFA9}
-.nums-k{font-size:13px;font-weight:700;color:var(--muted)}
-.nums .kpi-v{font-size:76px;line-height:1;font-weight:800;color:var(--navy);letter-spacing:-.02em}
-.nums .kpi-v small{font-size:18px;margin-left:6px;color:var(--ink);letter-spacing:0}
-.nums-x{font-size:14px;line-height:1.75}
-.nums-s{font-size:12px;color:var(--muted);margin-top:auto}
-.sx{padding:80px 0;border-top:1px solid #C9BFA9}
-.sx-grid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:56px;align-items:start}
-.sx-side{position:sticky;top:110px}
-.sx-no{display:block;font-size:72px;line-height:.9;font-weight:800;margin-bottom:14px}
-.sx-side h2{margin:0;font-size:28px;line-height:1.45}
-.sx-range{margin:6px 0 18px;font-size:13px;font-weight:700;color:var(--green);letter-spacing:.06em}
-.sx-text{margin:0;font-size:14.5px;line-height:2}
-.sx-fig{margin:0}
-.sx-fig figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
-.sx-h3{font-size:18px;margin:44px 0 6px}
-.sx-sub{font-size:13.5px;line-height:1.8;color:var(--muted);margin:0 0 14px}
-.sx-src{font-size:12.5px;color:var(--muted);margin:6px 0 0;line-height:1.8}
-.sx .db-note{margin-top:18px}
-.sx .tbl{margin:10px 0 0}
-.chart .mk{fill:#9AA3C7}.chart .mk.hi{fill:var(--navy)}
-.chart .bar:hover .mk,.chart .bar:focus .mk{fill:var(--green)}
-.chart .dl{font-size:22px}.sx .chart .ax{font-size:18px}
-.lc{display:block;width:100%;height:auto;overflow:visible}
-.lc .gl{stroke:#E2DBCB;stroke-width:1}
-.lc .ax{font-size:18px;fill:#5E5A50;font-family:"Bricolage Grotesque",sans-serif}
-.lc .ln{fill:none;stroke:var(--navy);stroke-width:3;stroke-linejoin:round}
-.lc .ar{fill:var(--navy);opacity:.10}
-.lc .hl circle{fill:var(--navy);stroke:var(--paper);stroke-width:3}
-.lc .hl-t{font-size:22px;font-weight:700;fill:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;paint-order:stroke;stroke:var(--paper);stroke-width:5px}
-.lc .hit{fill:transparent}.lc .pt{outline:none}
-.lc .dot{fill:var(--green);opacity:0;transition:opacity .12s}
-.lc .pt:hover .dot,.lc .pt:focus .dot{opacity:1}
-.hm-wrap{overflow-x:auto}
-.hm{width:100%;border-collapse:separate;border-spacing:3px;font-size:14px;table-layout:fixed}
-.hm caption{caption-side:bottom;text-align:left;font-size:12.5px;color:var(--muted);padding-top:6px}
-.hm th{font-size:12px;font-weight:700;color:var(--muted);text-align:center;line-height:1.4;padding:4px 2px;vertical-align:bottom}
-.hm tbody th{text-align:right;padding-right:10px;width:3.2em;color:var(--ink);font-size:13px}
-.hm td{text-align:center;padding:9px 4px;border-radius:4px;font-family:"Bricolage Grotesque",sans-serif;font-weight:500;background:rgba(23,35,106,var(--a));color:var(--ink)}
-.hm td.dk{color:#F3EFE6}
-.cmp{background:transparent;border:0;padding:0;gap:14px}
-.cmp .hb{grid-template-columns:11em 1fr 4.5em}
-.cmp .hb-k small{display:block;font-size:11.5px;color:var(--muted)}
-.cmp .hb-track{height:22px;background:#E9E3D5}
-.cmp .hb-v{font-size:22px}
-.ship{margin-top:36px;padding-top:24px;border-top:1px dashed #C9BFA9}
-.ship p{font-size:14.5px;line-height:1.95;margin:0}
-.db-h{font-size:24px}
-/* 動き */
-.dm .lc .ln{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s cubic-bezier(.4,.1,.2,1)}
-.dm .lc .ar{opacity:0;transition:opacity 1s 1.4s}
-.dm .lc .hl{opacity:0;transition:opacity .5s 2s}
-.dm .lc.in .ln{stroke-dashoffset:0}.dm .lc.in .ar{opacity:.10}.dm .lc.in .hl{opacity:1}
-.dm .hm td{opacity:0;transform:scale(.6);transition:opacity .45s var(--d),transform .45s cubic-bezier(.2,.7,.2,1) var(--d)}
-.dm .hm.in td{opacity:1;transform:none}
-@media(max-width:960px){.sx-grid{grid-template-columns:1fr;gap:20px}.sx-side{position:static}}
-@media(max-width:768px){
- .hx .hero-photo img{aspect-ratio:4/3}
- .nums-list{grid-template-columns:1fr}
- .nums-list li{padding:18px 4px}
- .nums-list li+li{border-left:0;border-top:1px solid #C9BFA9}
- .nums .kpi-v{font-size:54px}
- .sx{padding:48px 0}
- .sx-no{font-size:52px;display:inline-block;margin:0 12px 0 0;vertical-align:-6px}
- .sx-side h2{display:inline;font-size:22px}
- .sx-range{margin-top:8px}
- .lc .ax{font-size:26px}.lc .hl-t{font-size:24px;stroke-width:7px}.lc .ln{stroke-width:4}
- .chart .dl{font-size:26px}.sx .chart .ax{font-size:24px}
- .hm{font-size:12.5px;border-spacing:2px}.hm th{font-size:10.5px}.hm td{padding:8px 2px}.hm tbody th{width:2.6em;padding-right:4px}
- .cmp .hb{grid-template-columns:8.5em 1fr 3.6em;font-size:12.5px}.cmp .hb-v{font-size:17px}
-}
-@media (prefers-reduced-motion:reduce){.lc .ln{stroke-dasharray:none}}
 </style>
+<link rel="stylesheet" href="css/databank.css"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://ogasawara-boiss.jp/"}, {"@type": "ListItem", "position": 2, "name": "小笠原データバンク", "item": "https://ogasawara-boiss.jp/databank.html"}, {"@type": "ListItem", "position": 3, "name": "小笠原の雨・風・波の日数", "item": "https://ogasawara-boiss.jp/databank-tenkou.html"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "小笠原（父島）は年に何日くらい雨が降りますか？", "acceptedAnswer": {"@type": "Answer", "text": "1日に1mm以上の雨が降った日は、2025年が127日、2024年が101日でした（気象庁）。"}}, {"@type": "Question", "name": "父島で雨の日が多いのは何月ですか？", "acceptedAnswer": {"@type": "Answer", "text": "2016〜2025年の平均では、1mm以上の雨が降った日は10月が12.5日でもっとも多く、2月が7.4日でもっとも少ない月です（気象庁の日ごとの値から当法人が数えた日数）。"}}, {"@type": "Question", "name": "小笠原の海で波が高いのはいつですか？", "acceptedAnswer": {"@type": "Answer", "text": "父島近海で1日の最大波高が2.5mをこえた日の割合は、2017〜2025年では1月が47%でもっとも高く、6月と7月が9%でもっとも低い月です。波のモデルの計算値から当法人が数えた割合です。"}}, {"@type": "Question", "name": "おがさわら丸は揺れますか？", "acceptedAnswer": {"@type": "Answer", "text": "運航する小笠原海運は、横揺れを防ぐ装置で揺れを大幅に軽減しているとしたうえで、外洋を航行するため全く揺れないとは言えないと説明しています。揺れの大きさの公表値は見つかりませんでした。"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "小笠原の雨・風・波の日数", "inLanguage": "ja", "datePublished": "2026-12-20", "author": {"@type": "Organization", "name": "特定非営利活動法人 小笠原海洋島研究会（BOISS）"}, "citation": ["https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&block_no=47971&year=2025&month=&day=&view=a1", "https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&block_no=47971&year=2025&month=&day=&view=a3", "https://pae-paha.pacioos.hawaii.edu/erddap/griddap/ww3_global.html", "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2023/04/5140f7fda94a823b59fad5578a49ca2c.pdf", "https://www.mlit.go.jp/common/001046508.pdf"]}</script>
@@ -428,7 +349,7 @@ figure:hover .photo img{transform:scale(1.025)}
 <p class="lead">父島で雨が降った日、風が強かった日、まわりの海の波の高さ。気象庁と海外の公的機関が公表しているデータから。</p>
 <p class="asof">公開：2026年12月／出典の確認日：2026年12月20日</p>
 </div>
-<div class="wrap"><figure class="hero-photo"><img src="images/img-03.jpg" alt="小笠原の海と島" width="1600" height="1066"></figure></div>
+<div class="wrap"><figure class="hero-photo"><img src="images/img-03.jpg" alt="小笠原・父島の海と島々" width="1600" height="1066"><figcaption>父島の海と島々</figcaption></figure></div>
 </section>
 
 <section class="nums" aria-label="このページの要点"><div class="wrap"><ol class="nums-list">
@@ -477,7 +398,7 @@ figure:hover .photo img{transform:scale(1.025)}
 <details class="tbl"><summary>2017〜2025年の年ごとの表を見る</summary><div class="db-scroll"><table class="db-tbl"><thead><tr><th scope="col">年</th><th scope="col">数えた日数</th><th scope="col">2.5mをこえた日</th><th scope="col">割合</th><th scope="col">4mをこえた日</th><th scope="col">割合</th></tr></thead><tbody><tr><td>2025</td><td class="n">342</td><td class="n">88</td><td class="n">25.7%</td><td class="n">12</td><td class="n">3.5%</td></tr><tr><td>2024</td><td class="n">366</td><td class="n">99</td><td class="n">27.0%</td><td class="n">10</td><td class="n">2.7%</td></tr><tr><td>2023</td><td class="n">365</td><td class="n">75</td><td class="n">20.5%</td><td class="n">13</td><td class="n">3.6%</td></tr><tr><td>2022</td><td class="n">363</td><td class="n">90</td><td class="n">24.8%</td><td class="n">9</td><td class="n">2.5%</td></tr><tr><td>2021</td><td class="n">357</td><td class="n">114</td><td class="n">31.9%</td><td class="n">17</td><td class="n">4.8%</td></tr><tr><td>2020</td><td class="n">366</td><td class="n">78</td><td class="n">21.3%</td><td class="n">6</td><td class="n">1.6%</td></tr><tr><td>2019</td><td class="n">365</td><td class="n">100</td><td class="n">27.4%</td><td class="n">19</td><td class="n">5.2%</td></tr><tr><td>2018</td><td class="n">365</td><td class="n">80</td><td class="n">21.9%</td><td class="n">8</td><td class="n">2.2%</td></tr><tr><td>2017</td><td class="n">363</td><td class="n">93</td><td class="n">25.6%</td><td class="n">13</td><td class="n">3.6%</td></tr><tr><td>合計</td><td class="n">3252</td><td class="n">817</td><td class="n">25.1%</td><td class="n">107</td><td class="n">3.3%</td></tr></tbody></table></div></details>
 <h3 class="sx-h3">東京と父島の間の海と比べると（2023〜2025年）</h3>
 <p class="sx-sub">東京と父島の間の海は北緯31.0度・東経140.5度の値。1日の最大の波高がこえた日の割合です。</p>
-<div class="hbars cmp"><div class="hb" tabindex="0"><span class="hb-k">東京と父島の間の海<small>2.5m超</small></span><span class="hb-track"><span class="hb-fill" style="width:85.0%"></span></span><span class="hb-v">42.5<small>%</small></span></div><div class="hb" tabindex="0"><span class="hb-k">父島近海<small>2.5m超</small></span><span class="hb-track"><span class="hb-fill" style="width:48.8%"></span></span><span class="hb-v">24.4<small>%</small></span></div><div class="hb" tabindex="0"><span class="hb-k">東京と父島の間の海<small>4m超</small></span><span class="hb-track"><span class="hb-fill t2" style="width:22.6%"></span></span><span class="hb-v">11.3<small>%</small></span></div><div class="hb" tabindex="0"><span class="hb-k">父島近海<small>4m超</small></span><span class="hb-track"><span class="hb-fill t2" style="width:6.6%"></span></span><span class="hb-v">3.3<small>%</small></span></div></div>
+<div class="hbars cmp"><div class="hb" tabindex="0"><span class="hb-k">東京と父島の間の海<small>2.5m超</small></span><span class="hb-track"><span class="hb-fill" style="width:42.5%"></span></span><span class="hb-v">42.5<small>%</small></span></div><div class="hb" tabindex="0"><span class="hb-k">父島近海<small>2.5m超</small></span><span class="hb-track"><span class="hb-fill" style="width:24.4%"></span></span><span class="hb-v">24.4<small>%</small></span></div><div class="hb" tabindex="0"><span class="hb-k">東京と父島の間の海<small>4m超</small></span><span class="hb-track"><span class="hb-fill t2" style="width:11.3%"></span></span><span class="hb-v">11.3<small>%</small></span></div><div class="hb" tabindex="0"><span class="hb-k">父島近海<small>4m超</small></span><span class="hb-track"><span class="hb-fill t2" style="width:3.3%"></span></span><span class="hb-v">3.3<small>%</small></span></div></div>
 <details class="tbl"><summary>日数の表を見る</summary><div class="db-scroll"><table class="db-tbl"><thead><tr><th scope="col">場所（2023〜2025年）</th><th scope="col">数えた日数</th><th scope="col">2.5mをこえた日</th><th scope="col">割合</th><th scope="col">4mをこえた日</th><th scope="col">割合</th></tr></thead><tbody><tr><td>東京と父島の間の海</td><td class="n">1072</td><td class="n">456</td><td class="n">42.5%</td><td class="n">121</td><td class="n">11.3%</td></tr><tr><td>父島近海</td><td class="n">1073</td><td class="n">262</td><td class="n">24.4%</td><td class="n">35</td><td class="n">3.3%</td></tr></tbody></table></div></details>
 <p class="db-note">ハワイ大学などが運営する太平洋諸島海洋観測システム（PacIOOS）が、アメリカ海洋大気庁（NOAA）の風のデータと波のモデル「WaveWatch III」で計算した値です。<b>観測ではありません。</b>3時間ごとの値から、日本時間の1日ごとの最大を当法人が抜き出して数えました。値が6個に満たない日は除いています。モデルの格子は約50km間隔で、島のかげや湾の中の波は表していません。気象庁の波の高さの表し方では、2.5mをこえ4mまでを「波が高い」、4mをこえ6mまでを「しける」といいます。船の欠航やツアーの中止の基準ではありません。</p>
 <p class="sx-src">出典：<a href="https://pae-paha.pacioos.hawaii.edu/erddap/griddap/ww3_global.html" rel="noopener" target="_blank">PacIOOS「WaveWatch III (WW3) Global Wave Model」</a>（データのページ・英語）、波の高さの表し方：石垣島地方気象台の資料（<a href="https://www.data.jma.go.jp/ishigaki/press/info_station/data/202103.pdf" rel="noopener" target="_blank">PDF</a>）</p>
@@ -491,11 +412,11 @@ figure:hover .photo img{transform:scale(1.025)}
 <p class="db-src">出典：小笠原村「小笠原村観光振興ビジョン」令和5年3月（<a href="https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2023/04/5140f7fda94a823b59fad5578a49ca2c.pdf" rel="noopener" target="_blank">PDF</a>）、国土交通省 都市・地域整備局「小笠原諸島における不利性・優位性転換可能性調査 報告書」平成19年3月（<a href="https://www.mlit.go.jp/common/001046508.pdf" rel="noopener" target="_blank">PDF</a>）</p>
 </div></section>
 <section class="db-sec"><div class="wrap">
-<h2>よくあるご質問</h2>
+<h2 class="min db-h">よくあるご質問</h2>
 <div class="db-faq"><details><summary>Q1. 小笠原（父島）は年に何日くらい雨が降りますか？</summary><p>1日に1mm以上の雨が降った日は、2025年が127日、2024年が101日でした（<a href="https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=&amp;day=&amp;view=a1" rel="noopener" target="_blank">気象庁</a>）。</p></details><details><summary>Q2. 父島で雨の日が多いのは何月ですか？</summary><p>2016〜2025年の平均では、1mm以上の雨が降った日は10月が12.5日でもっとも多く、2月が7.4日でもっとも少ない月です（<a href="https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=1&amp;day=&amp;view=" rel="noopener" target="_blank">気象庁の日ごとの値</a>から当法人が数えた日数）。</p></details><details><summary>Q3. 小笠原の海で波が高いのはいつですか？</summary><p>父島近海で1日の最大波高が2.5mをこえた日の割合は、2017〜2025年では1月が47%でもっとも高く、6月と7月が9%でもっとも低い月です。<a href="https://pae-paha.pacioos.hawaii.edu/erddap/griddap/ww3_global.html" rel="noopener" target="_blank">波のモデルの計算値</a>から当法人が数えた割合です。</p></details><details><summary>Q4. おがさわら丸は揺れますか？</summary><p>運航する<a href="https://www.ogasawarakaiun.co.jp/faq/" rel="noopener" target="_blank">小笠原海運</a>は、横揺れを防ぐ装置で揺れを大幅に軽減しているとしたうえで、外洋を航行するため全く揺れないとは言えないと説明しています。揺れの大きさの公表値は見つかりませんでした。</p></details></div>
 </div></section>
 <section class="db-sec"><div class="wrap">
-<h2>出典台帳</h2>
+<h2 class="min db-h">出典台帳</h2>
 <ol class="db-ledger">
 <li>気象庁「過去の気象データ検索」父島（地点番号47971）：年ごとの値（詳細）の各階級の日数、日ごとの値（2016〜2025年）。<a href="https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=&amp;day=&amp;view=a1" rel="noopener" target="_blank">https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=&amp;day=&amp;view=a1</a>／<a href="https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=&amp;day=&amp;view=a3" rel="noopener" target="_blank">https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=&amp;day=&amp;view=a3</a>／<a href="https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=1&amp;day=&amp;view=" rel="noopener" target="_blank">https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&amp;block_no=47971&amp;year=2025&amp;month=1&amp;day=&amp;view=</a>（2026年12月20日確認）</li>
 <li>Pacific Islands Ocean Observing System (PacIOOS), WaveWatch III (WW3) Global Wave Model（ww3_global、変数Thgt）。<a href="https://pae-paha.pacioos.hawaii.edu/erddap/griddap/ww3_global.html" rel="noopener" target="_blank">https://pae-paha.pacioos.hawaii.edu/erddap/griddap/ww3_global.html</a>（2026年12月20日確認）</li>
@@ -506,7 +427,7 @@ figure:hover .photo img{transform:scale(1.025)}
 </ol>
 </div></section>
 <section class="db-sec"><div class="wrap">
-<h2>このページで扱っていないこと</h2>
+<h2 class="min db-h">このページで扱っていないこと</h2>
 <ul>
 <li><b>ツアーが中止になった日数：</b>公表された記録が見つからないため載せていません。3と4の日数は、中止の日数ではありません。</li>
 <li><b>おがさわら丸・ははじま丸の欠航の回数：</b>年ごとの回数をまとめた公的な資料や運航会社の公表値が見つからないため載せていません。</li>
@@ -516,9 +437,9 @@ figure:hover .photo img{transform:scale(1.025)}
 </ul>
 </div></section>
 <section class="db-sec"><div class="wrap">
-<h2>このページのデータの引用・ご相談</h2>
+<h2 class="min db-h">このページのデータの引用・ご相談</h2>
 <p>このページの数値を引用する場合は、各数値の出典を直接ご確認のうえ、出典を明記してください。誤りや新しい資料のお知らせ、取材・調査・視察のご相談は、<a href="index.html?inq=%E5%8F%96%E6%9D%90%E3%83%BB%E3%81%9D%E3%81%AE%E4%BB%96&amp;from=databank-tenkou#contact">お問い合わせフォーム</a>または info@ogasawara-boiss.jp までお寄せください。</p>
-<h2 style="margin-top:36px">このページについて</h2>
+<h2 class="min db-h" style="margin-top:36px">このページについて</h2>
 <p>発行：特定非営利活動法人 小笠原海洋島研究会（BOISS）。作り方：AIが一次資料を読んで数値と出典を拾い下書きし、BOISSが内容を確認して公開しています。作り方のルールは<a href="databank.html#rules">小笠原データバンク</a>に掲載しています。公開：2026年12月。</p>
 </div></section>
 </main>
@@ -578,25 +499,7 @@ document.querySelectorAll('[data-g-toggle]').forEach(function(x){x.addEventListe
 m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false);});})();
 </script>
-<script>
-document.querySelectorAll('.chart-wrap').forEach(function(w){var t=w.querySelector('.tip');
-function show(e){var g=e.currentTarget,r=g.querySelector('.mk').getBoundingClientRect(),b=w.getBoundingClientRect();t.textContent=g.getAttribute('data-tip');t.style.left=(r.left-b.left+r.width/2)+'px';t.style.top=(r.top-b.top)+'px';t.style.opacity=1;}
-function hide(){t.style.opacity=0;}
-w.querySelectorAll('.bar').forEach(function(g){g.addEventListener('mouseenter',show);g.addEventListener('focus',show);g.addEventListener('mouseleave',hide);g.addEventListener('blur',hide);});
-});
-</script>
-<script>
-(function(){
- // 折れ線のなぞる線・濃淡表を、画面に入ったときに動かす
- var els=[].slice.call(document.querySelectorAll('.lc,.hm'));
- if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in');});}
- else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});els.forEach(function(e){io.observe(e);});setTimeout(function(){els.forEach(function(e){e.classList.add('in');});},8000);}
- // 折れ線の点のツールチップ
- document.querySelectorAll('.chart-wrap').forEach(function(w){var t=w.querySelector('.tip');if(!t)return;
-  w.querySelectorAll('.pt').forEach(function(g){function s(){var r=g.querySelector('.dot').getBoundingClientRect(),b=w.getBoundingClientRect();t.textContent=g.getAttribute('data-tip');t.style.left=(r.left-b.left+r.width/2)+'px';t.style.top=(r.top-b.top-6)+'px';t.style.opacity=1;}function h(){t.style.opacity=0;}
-  g.addEventListener('mouseenter',s);g.addEventListener('focus',s);g.addEventListener('mouseleave',h);g.addEventListener('blur',h);});});
-})();
-</script>
+<script src="js/databank.js" defer></script>
 <script src="js/data-motion.js" defer></script>
 </body>
 </html>
