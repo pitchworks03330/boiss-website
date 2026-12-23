@@ -60,7 +60,7 @@
 .dm .lc.in .ln{stroke-dashoffset:0}.dm .lc.in .ar{opacity:.10}.dm .lc.in .hl{opacity:1}
 .dm .hm td{opacity:0;transform:scale(.6);transition:opacity .45s var(--d),transform .45s cubic-bezier(.2,.7,.2,1) var(--d)}
 .dm .hm.in td{opacity:1;transform:none}
-@media(max-width:960px){.sx-grid{grid-template-columns:1fr;gap:20px}.sx-side{position:static}}
+@media(max-width:960px){.sx-grid{grid-template-columns:minmax(0,1fr);gap:20px}.sx-side{position:static}}
 @media(max-width:768px){
  .hx .hero-photo img{aspect-ratio:4/3}
  .nums-list{grid-template-columns:1fr}
@@ -171,3 +171,5 @@
 .sx .db-tbl td:first-child{min-width:5em}
 @media(max-width:768px){.sx .hbars:not(.cmp) .hb{grid-template-columns:8em 1fr 5em}}
 @media(max-width:768px){.sx .hbars.cmp .hb{grid-template-columns:8em 1fr 4.6em}}
+/* スマホの表：余白をつめて、言葉の途中で改行しない幅をとる */
+@media(max-width:768px){.sx .db-tbl{font-size:12.5px}.sx .db-tbl th,.sx .db-tbl td{padding:7px 6px}.sx .db-tbl td:first-child{min-width:0}}

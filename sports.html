@@ -114,22 +114,22 @@ footer a{color:var(--paper)}
 .hero-photo img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;object-position:center 58%}
 @media(max-width:768px){.hero-photo{margin-top:32px}.hero-photo img{aspect-ratio:4/3}}
 .photo.tall img{aspect-ratio:3/4}
-.product .photo{border-radius:0}
+
 .brand-logo{display:block;width:120px;height:auto;margin:0 0 24px}
 .benefits{margin:0 0 24px;padding:24px 28px;background:#fff;border:1px solid var(--line);border-radius:6px;list-style:none;display:grid;gap:10px;font-size:15px;line-height:1.8}
 .benefits li{position:relative;padding-left:22px}
 .benefits li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--green)}
 .product-band{margin:56px 0 28px;padding:18px;border-radius:6px;background:#8FD9B6;color:var(--ink);text-align:center;font-size:24px;font-weight:800;letter-spacing:.04em}
 .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.product{background:#fff;border:1px solid var(--line);border-radius:6px;padding:0 0 22px;overflow:hidden;display:flex;flex-direction:column}
-.product h3{margin:20px 22px 12px;font-size:17px;line-height:1.5}
+.product{padding:0 0 22px;display:flex;flex-direction:column}
+.product h3{margin:16px 0 8px;font-size:17px;line-height:1.5}
 .price{margin:0 22px;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14px;line-height:1.6}
 .price dt{color:var(--muted)}
 .price dd{margin:0;text-align:right;font-weight:700}
 .price .member{color:var(--green)}
 .shop-note{margin:24px 0 0;font-size:14px;line-height:1.9}
 .record{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:28px}
-.record>li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px 30px}
+.record>li{border-top:1px solid #C9BFA9;padding:28px 0}
 .rec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
 .rec-date{font-size:15px;font-weight:800;color:var(--green);letter-spacing:.06em}
 .rec-head h3{margin:0;font-size:20px;line-height:1.5}
@@ -160,7 +160,7 @@ footer a{color:var(--paper)}
   .since-h{display:block;margin:4px 0 0}
   .funding{padding:18px;font-size:12.5px}
   .back{padding-bottom:80px}
-  .record>li{padding:20px 18px}
+  .record>li{padding:24px 0}
   .rec-body{grid-template-columns:1fr;gap:18px}
   .rec-head{gap:4px 12px}
   .rec-head h3{font-size:18px}
@@ -223,7 +223,7 @@ figure:hover .photo img{transform:scale(1.025)}
  .g-header{padding:12px 16px}.g-logo img{height:42px}.g-nav{gap:10px}.g-cta{padding:10px 14px;font-size:13px}.g-burger{width:44px;height:44px}
  .g-menu{grid-template-columns:1fr;padding:20px 16px 40px;gap:20px}.g-menu-l{order:2}.g-org img{width:64px;height:64px}.g-org strong{font-size:17px}.g-org span{font-size:12px}
  .g-mi{grid-template-columns:40px 1fr auto;gap:10px}.g-ja{font-size:18px}.g-sub .g-ja{font-size:15px}
- .g-fwrap{padding:0 16px}.g-fgrid{grid-template-columns:1fr}.g-footer{padding:52px 0 30px}
+ .g-fwrap{padding:0 16px}.g-fgrid{grid-template-columns:1fr}.g-fnav{grid-template-columns:auto auto;gap:12px 10px;font-size:13px}.g-fnav a{gap:10px;white-space:nowrap}.g-footer{padding:52px 0 30px}
 }
 
 /* page-end contact block */
@@ -232,13 +232,10 @@ figure:hover .photo img{transform:scale(1.025)}
 .pc-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid #C9BFA9}
 .pc-head h2{margin:0;font-size:24px}.pc-head .en{font-size:12px;letter-spacing:.25em;color:#1A7A43;font-weight:800}
 .pc-lead{margin:0 0 22px;font-size:14.5px;line-height:1.9;color:#3A4A50}
-.pc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.pc-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #D9D1BF;border-radius:10px;padding:22px 22px 20px;text-decoration:none;color:#131A38;transition:transform .25s,box-shadow .25s}
-.pc-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(19,26,56,.10);color:#131A38}
-.pc-card:first-child{background:#17236A;color:#F3EFE6;border-color:#17236A}.pc-card:first-child:hover{color:#F3EFE6}
-.pc-ic{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(26,122,67,.1);color:#1A7A43;margin-bottom:4px}
-.pc-card:first-child .pc-ic{background:rgba(243,239,230,.15);color:#F3EFE6}
-.pc-t{font-size:17px;font-weight:700}.pc-x{font-size:13px;line-height:1.8;opacity:.85;flex-grow:1}.pc-a{font-size:13px;font-weight:700;margin-top:8px;color:#1A7A43}.pc-card:first-child .pc-a{color:#8FD9B6}
+.pc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.pc-card{display:flex;flex-direction:column;gap:6px;border-top:2px solid #131A38;padding:18px 0 20px;text-decoration:none;color:#131A38}
+.pc-card:hover{color:#131A38}.pc-card:hover .pc-t{color:#1A7A43}
+.pc-t{font-size:17px;font-weight:700}.pc-x{font-size:13px;line-height:1.8;opacity:.85;flex-grow:1}.pc-a{font-size:13px;font-weight:700;margin-top:8px;color:#1A7A43}
 @media(max-width:900px){.pc-grid{grid-template-columns:1fr}.pc-wrap{padding:0 16px}.page-consult{padding:48px 0 16px}}
 .g-lang{font-size:13px;font-weight:700;text-decoration:none;color:#131A38;border:1px solid #131A38;border-radius:999px;padding:7px 12px;white-space:nowrap;letter-spacing:.06em}.g-lang:hover{background:#131A38;color:#F3EFE6}
 </style>
@@ -362,7 +359,7 @@ figure:hover .photo img{transform:scale(1.025)}
 </div>
 </section>
 
-<div class="wrap"><p style="margin:0;padding:22px 0;border-top:1px solid #C9BFA9;font-size:14.5px;line-height:2"><strong style="margin-right:14px">関連するデータ</strong>月ごとの気温や雨の日数は、<a href="databank-kikou.html">小笠原の気温・降水量・海面水温</a>、<a href="databank-tenkou.html">小笠原の雨・風・波の日数</a> にまとめています。</p></div>
+<div class="wrap"><p style="margin:0;padding:22px 0;border-top:1px solid #C9BFA9;font-size:14.5px;line-height:2"><strong style="display:block">関連するデータ</strong>月ごとの気温や雨の日数は、<a href="databank-kikou.html" style="display:inline-block">小笠原の気温・降水量・海面水温</a>、<a href="databank-tenkou.html" style="display:inline-block">小笠原の雨・風・波の日数</a> にまとめています。</p></div>
 <div class="back"><a href="/#activities">← 活動内容に戻る</a></div>
 </main>
 
@@ -371,9 +368,9 @@ figure:hover .photo img{transform:scale(1.025)}
 <div class="pc-head"><h2 id="pc-title">このページについてのご相談</h2><span class="en">CONTACT</span></div>
 <p class="pc-lead">ネイチャースポーツについてのご質問や、取材・連携のご相談をお気軽にお寄せください。</p>
 <div class="pc-grid">
-<a class="pc-card" href="/?inq=%E7%92%B0%E5%A2%83%E6%95%99%E8%82%B2%E3%83%BB%E7%A0%94%E4%BF%AE&amp;from=sports#contact"><span class="pc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span><span class="pc-t">お問い合わせ</span><span class="pc-x">ご相談の内容に合わせて、BOISSのスタッフがお返事します。</span><span class="pc-a">フォームへ →</span></a>
-<a class="pc-card" href="companies.html"><span class="pc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg></span><span class="pc-t">企業・団体の方へ</span><span class="pc-x">CSR・社員研修・ワーケーションなど、小笠原での連携をご提案します。</span><span class="pc-a">ご案内を見る →</span></a>
-<a class="pc-card" href="/?inq=%E5%AF%84%E4%BB%98%E3%83%BB%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&amp;from=sports#contact"><span class="pc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="pc-t">寄付で応援する</span><span class="pc-x">海ごみの回収や環境教育など、島の自然を守る活動を支えてください。</span><span class="pc-a">寄付について問い合わせる →</span></a>
+<a class="pc-card" href="/?inq=%E7%92%B0%E5%A2%83%E6%95%99%E8%82%B2%E3%83%BB%E7%A0%94%E4%BF%AE&amp;from=sports#contact"><span class="pc-t">お問い合わせ</span><span class="pc-x">ご相談の内容に合わせて、BOISSのスタッフがお返事します。</span><span class="pc-a">フォームへ →</span></a>
+<a class="pc-card" href="companies.html"><span class="pc-t">企業・団体の方へ</span><span class="pc-x">CSR・社員研修・ワーケーションなど、小笠原での連携をご提案します。</span><span class="pc-a">ご案内を見る →</span></a>
+<a class="pc-card" href="/?inq=%E5%AF%84%E4%BB%98%E3%83%BB%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&amp;from=sports#contact"><span class="pc-t">寄付で応援する</span><span class="pc-x">海ごみの回収や環境教育など、島の自然を守る活動を支えてください。</span><span class="pc-a">寄付について問い合わせる →</span></a>
 </div>
 </div>
 </section>
@@ -421,5 +418,6 @@ document.querySelectorAll('[data-g-toggle]').forEach(function(x){x.addEventListe
 m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false);});})();
 </script>
+<script src="js/line-breaks.js" defer></script>
 </body>
 </html>

@@ -270,7 +270,10 @@ body{--scroll-y:0}
 
 /* supporters as trust proof */
 .supporters-section{border-top:1px solid #D3C8B3;padding-top:72px!important}
-.supporters-section::before{content:'環境省・東京都・民間基金等との事業・助成実績';display:block;font-size:15px;font-weight:700;line-height:1.7;margin-bottom:-10px}
+.supporters-section::before{content:'環境省・東京都・民間基金等との事業・助成実績';display:block;font-size:15px;font-weight:700;line-height:1.7;margin-bottom:-10px;padding:0 80px}
+html:not([lang=ja]) .supporters-section::before{content:none}
+@media(max-width:1199px){.supporters-section::before{padding:0 40px}}
+@media(max-width:768px){.supporters-section::before{content:'環境省・東京都・民間基金等との\A事業・助成実績';white-space:pre-line;padding:0 20px}}
 
 /* pre-contact CTA */
 .pre-contact-cta{margin:40px 80px 48px;background:#131A38;color:#F3EFE6;border-radius:12px;padding:72px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;overflow:hidden;position:relative}
@@ -664,7 +667,7 @@ body{--scroll-y:0}
 <span class="en" style="font-size: 14px; letter-spacing: 0.3em; padding-bottom: 12px">ABOUT US</span>
 </div>
 <div class="reveal" style="grid-column: span 5; display: flex; flex-direction: column">
-<div class="en about-slogan" style="font-size: 112px; font-weight: 800; line-height: 0.88; letter-spacing: -0.02em"><span class="nw">OUR HOME.</span><br/><span class="nw" style="color: #1A7A43">OUR FUTURE.</span></div>
+<div class="en about-slogan" style="font-size: min(7vw, 112px); font-weight: 800; line-height: 0.88; letter-spacing: -0.02em"><span class="nw">OUR HOME.</span><br/><span class="nw" style="color: #1A7A43">OUR FUTURE.</span></div>
 </div>
 <div class="reveal" style="grid-column: 7 / span 6; display: flex; flex-direction: column; gap: 28px; padding-top: 12px">
 <h2 class="min" style="margin: 0; font-size: 40px; line-height: 1.6; font-weight: 800">Beautiful islands,<br/>forever.</h2>
@@ -1162,6 +1165,16 @@ body{--scroll-y:0}
 <span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Debris</span>
 <span style="font-size: 15px; line-height: 1.7">Cleanup event for Zero Marine Litter Week; we collected beach debris with participants</span>
 <span class="en" style="color: #1A7A43">→</span>
+</a><a class="topic-row" href="#topics-all" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9">
+<span class="en" style="font-size: 14px; font-weight: 800">2026.03.25</span>
+<span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Research</span>
+<span style="font-size: 15px; line-height: 1.7">A year-long survey measuring microplastics monthly at four sites: Miyanohama, Omura, Seihyo and Ogiura beaches</span>
+<span class="en" style="color: #1A7A43">→</span>
+</a><a class="topic-row" href="#topics-all" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9">
+<span class="en" style="font-size: 14px; font-weight: 800">2026.03.21</span>
+<span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Exchange</span>
+<span style="font-size: 15px; line-height: 1.7">Exchange beach cleanup with Suginami City, with groups competing on the amount collected</span>
+<span class="en" style="color: #1A7A43">→</span>
 </a><a class="topic-row" href="https://www.instagram.com/boiss_ogasawara/" rel="noopener" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9" target="_blank">
 <span class="en" style="font-size: 14px; font-weight: 800">2026.03.17</span>
 <span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Marine Worker</span>
@@ -1188,19 +1201,9 @@ body{--scroll-y:0}
 <span style="font-size: 15px; line-height: 1.7">Beach cleanup at 30S Beach: a 4-hour cleanup by 12 local residents and 2 BOISS staff; 4.0 m³ collected under the Marine Worker program, including large debris at the foot of cliffs and on rocks.</span>
 <span class="en" style="color: #1A7A43">→</span>
 </a><a class="topic-row" href="#topics-all" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9">
-<span class="en" style="font-size: 14px; font-weight: 800">2026.03.XX</span>
-<span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Exchange</span>
-<span style="font-size: 15px; line-height: 1.7">Exchange beach cleanup with Suginami City, with groups competing on the amount collected</span>
-<span class="en" style="color: #1A7A43">→</span>
-</a><a class="topic-row" href="#topics-all" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9">
 <span class="en" style="font-size: 14px; font-weight: 800">2026.01.04</span>
 <span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Marine Worker</span>
 <span style="font-size: 15px; line-height: 1.7">Removed a large mass of washed-up fishing nets at Yakiba Beach under the Marine Worker program</span>
-<span class="en" style="color: #1A7A43">→</span>
-</a><a class="topic-row" href="#topics-all" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9">
-<span class="en" style="font-size: 14px; font-weight: 800">2026.XX.XX</span>
-<span style="font-size: 11px; text-align: center; background: #131A38; color: #F3EFE6; border-radius: 999px; padding: 4px 0">Research</span>
-<span style="font-size: 15px; line-height: 1.7">A year-long survey measuring microplastics monthly at four sites: Miyanohama, Omura, Seihyo and Ogiura beaches</span>
 <span class="en" style="color: #1A7A43">→</span>
 </a><a class="topic-row" href="#projects" style="text-decoration: none; color: #131A38; display: grid; grid-template-columns: 110px 84px 1fr 24px; gap: 16px; align-items: center; padding: 22px 12px; border-bottom: 1px solid #C9BFA9">
 <span class="en" style="font-size: 14px; font-weight: 800">2025.08.25</span>
@@ -1273,7 +1276,7 @@ body{--scroll-y:0}
 </nav>
 </div>
 <div style="display: flex; justify-content: space-between; font-size: 12px; opacity: 0.7; border-top: 1px solid rgba(243,239,230,0.2); padding-top: 24px">
-<span style="display: flex; gap: 24px; align-items: center"><a href="https://www.npo-homepage.go.jp/npoportal/detail/013006956" rel="noopener" target="_blank" class="navlink">Articles & annual reports (Japanese) ↗</a><a aria-label="Instagram" class="navlink" href="https://www.instagram.com/boiss_ogasawara/" rel="noopener" style="display: flex" target="_blank"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></a><a aria-label="Facebook" class="navlink" href="https://www.facebook.com/ogasawaraboiss/" rel="noopener" style="display: flex" target="_blank"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg></a></span>
+<span style="display: flex; gap: 24px; align-items: center"><a href="https://www.npo-homepage.go.jp/npoportal/detail/013006956" rel="noopener" target="_blank" class="navlink" style="white-space:nowrap">Articles & annual reports (Japanese) ↗</a><a aria-label="Instagram" class="navlink" href="https://www.instagram.com/boiss_ogasawara/" rel="noopener" style="display: flex" target="_blank"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></a><a aria-label="Facebook" class="navlink" href="https://www.facebook.com/ogasawaraboiss/" rel="noopener" style="display: flex" target="_blank"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg></a></span>
 <span class="en">© Bonin Oceanic Island Studies Society (BOISS)</span>
 </div>
 <div style="font-size:10px; line-height:1.6; opacity:.55; margin-top:10px">Photo: Ootahara / Wikimedia Commons (CC0) · Anagounagi / Wikimedia Commons (CC BY-SA 4.0)</div>
