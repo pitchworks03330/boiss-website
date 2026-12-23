@@ -119,7 +119,7 @@ footer a{color:var(--paper)}
 .benefits li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:8px;border-radius:50%;background:var(--green)}
 .product-band{margin:56px 0 28px;padding:18px;border-radius:6px;background:#8FD9B6;color:var(--ink);text-align:center;font-size:24px;font-weight:800;letter-spacing:.04em}
 .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.product{background:#fff;border:1px solid var(--line);border-radius:6px;padding:0 0 22px;overflow:hidden;display:flex;flex-direction:column}
+.product{padding:0 0 22px;display:flex;flex-direction:column}
 .product h3{margin:20px 22px 12px;font-size:17px;line-height:1.5}
 .price{margin:0 22px;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14px;line-height:1.6}
 .price dt{color:var(--muted)}
@@ -127,7 +127,7 @@ footer a{color:var(--paper)}
 .price .member{color:var(--green)}
 .shop-note{margin:24px 0 0;font-size:14px;line-height:1.9}
 .record{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:28px}
-.record>li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px 30px}
+.record>li{border-top:1px solid #C9BFA9;padding:28px 0}
 .rec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
 .rec-date{font-size:15px;font-weight:800;color:var(--green);letter-spacing:.06em}
 .rec-head h3{margin:0;font-size:20px;line-height:1.5}
@@ -221,16 +221,16 @@ figure:hover .photo img{transform:scale(1.025)}
  .g-header{padding:12px 16px}.g-logo img{height:42px}.g-nav{gap:10px}.g-cta{padding:10px 14px;font-size:13px}.g-burger{width:44px;height:44px}
  .g-menu{grid-template-columns:1fr;padding:20px 16px 40px;gap:20px}.g-menu-l{order:2}.g-org img{width:64px;height:64px}.g-org strong{font-size:17px}.g-org span{font-size:12px}
  .g-mi{grid-template-columns:40px 1fr auto;gap:10px}.g-ja{font-size:18px}.g-sub .g-ja{font-size:15px}
- .g-fwrap{padding:0 16px}.g-fgrid{grid-template-columns:1fr}.g-footer{padding:52px 0 30px}
+ .g-fwrap{padding:0 16px}.g-fgrid{grid-template-columns:1fr}.g-fnav{grid-template-columns:auto auto;gap:12px 10px;font-size:13px}.g-fnav a{gap:10px;white-space:nowrap}.g-footer{padding:52px 0 30px}
 }
 .asof{margin:14px 0 0;font-size:13px;color:var(--muted)}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:6px}
+.kpi{border-top:2px solid var(--ink);padding:16px 0 12px;display:flex;flex-direction:column;gap:6px}
 .kpi-l{font-size:13px;font-weight:700;color:var(--muted)}
 .kpi-v{font-size:44px;font-weight:800;line-height:1.1;color:var(--ink)}
 .kpi-v small{font-size:16px;font-weight:700;margin-left:4px;color:var(--muted)}
 .kpi-n{font-size:12px;line-height:1.7;color:var(--muted)}
-.chart-fig{margin:8px 0 0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 18px 14px}
+.chart-fig{margin:8px 0 0;padding:0}
 .chart-wrap{position:relative}
 .chart{display:block;width:100%;height:auto}
 .chart .gl{stroke:#ECE6D8;stroke-width:1}.chart .base{stroke:#C9BFA9;stroke-width:1}
@@ -244,7 +244,7 @@ figure:hover .photo img{transform:scale(1.025)}
 .tbl .table-scroll{margin-top:10px;overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
 .dt{width:100%;border-collapse:collapse;font-size:13.5px}.dt th,.dt td{padding:8px 14px;border-bottom:1px solid #ECE6D8;text-align:right}.dt th:first-child,.dt td:first-child{text-align:left}.dt thead th{background:#F7F4EC;font-size:12px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.hbars{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px}
+.hbars{display:flex;flex-direction:column;gap:14px;padding:0}
 .hb{display:grid;grid-template-columns:9.5em 1fr 5.5em;align-items:center;gap:12px;font-size:13.5px;outline:none}
 .hb-k{color:var(--ink)}.hb-v{text-align:right;font-weight:700;font-family:"Bricolage Grotesque",sans-serif}.hb-v small{font-weight:400;color:var(--muted)}
 .hb-track{height:14px;background:#F3EFE6;border-radius:4px;overflow:hidden}
@@ -252,7 +252,7 @@ figure:hover .photo img{transform:scale(1.025)}
 .hb:hover .hb-fill,.hb:focus .hb-fill{background:#1A7A43}
 .notes{background:var(--sand);border-radius:10px;padding:24px 28px}.notes h3{margin:0 0 10px;font-size:16px}.notes ul{margin:0;padding-left:1.2em;font-size:13.5px;line-height:2;color:#3A4A50}
 @media(max-width:960px){.kpis{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr;gap:40px}}
-@media(max-width:768px){.kpi{padding:16px}.kpi-v{font-size:32px}.chart .ax{font-size:20px}.chart .dl{font-size:22px}.hb{grid-template-columns:7.5em 1fr 4.8em;font-size:12.5px}.chart-fig{padding:14px 10px 10px}}
+@media(max-width:768px){.kpi{padding:14px 0 10px}.kpi-v{font-size:32px}.chart .ax{font-size:20px}.chart .dl{font-size:22px}.hb{grid-template-columns:7.5em 1fr 4.8em;font-size:12.5px}}
 
 /* page-end contact block */
 .page-consult{padding:72px 0 24px}
@@ -260,13 +260,10 @@ figure:hover .photo img{transform:scale(1.025)}
 .pc-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid #C9BFA9}
 .pc-head h2{margin:0;font-size:24px}.pc-head .en{font-size:12px;letter-spacing:.25em;color:#1A7A43;font-weight:800}
 .pc-lead{margin:0 0 22px;font-size:14.5px;line-height:1.9;color:#3A4A50}
-.pc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.pc-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #D9D1BF;border-radius:10px;padding:22px 22px 20px;text-decoration:none;color:#131A38;transition:transform .25s,box-shadow .25s}
-.pc-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(19,26,56,.10);color:#131A38}
-.pc-card:first-child{background:#17236A;color:#F3EFE6;border-color:#17236A}.pc-card:first-child:hover{color:#F3EFE6}
-.pc-ic{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(26,122,67,.1);color:#1A7A43;margin-bottom:4px}
-.pc-card:first-child .pc-ic{background:rgba(243,239,230,.15);color:#F3EFE6}
-.pc-t{font-size:17px;font-weight:700}.pc-x{font-size:13px;line-height:1.8;opacity:.85;flex-grow:1}.pc-a{font-size:13px;font-weight:700;margin-top:8px;color:#1A7A43}.pc-card:first-child .pc-a{color:#8FD9B6}
+.pc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.pc-card{display:flex;flex-direction:column;gap:6px;border-top:2px solid #131A38;padding:18px 0 20px;text-decoration:none;color:#131A38}
+.pc-card:hover{color:#131A38}.pc-card:hover .pc-t{color:#1A7A43}
+.pc-t{font-size:17px;font-weight:700}.pc-x{font-size:13px;line-height:1.8;opacity:.85;flex-grow:1}.pc-a{font-size:13px;font-weight:700;margin-top:8px;color:#1A7A43}
 @media(max-width:900px){.pc-grid{grid-template-columns:1fr}.pc-wrap{padding:0 16px}.page-consult{padding:48px 0 16px}}
 .g-lang{font-size:13px;font-weight:700;text-decoration:none;color:#131A38;border:1px solid #131A38;border-radius:999px;padding:7px 12px;white-space:nowrap;letter-spacing:.06em}.g-lang:hover{background:#131A38;color:#F3EFE6}
 </style>
@@ -324,7 +321,7 @@ figure:hover .photo img{transform:scale(1.025)}
 <section class="section">
 <div class="wrap">
 <div class="kpis">
-<div class="kpi"><span class="kpi-l">海ごみの累計回収量</span><span class="kpi-v en">約747<small>m³</small></span><span class="kpi-n">2009〜2025年度（マリンワーカー事業）</span></div>
+<div class="kpi"><span class="kpi-l">海ごみの累計回収量</span><span class="kpi-v en">約747<small>m³</small></span><span class="kpi-n">2009〜2025年度<span style="display:inline-block;letter-spacing:-.06em;white-space:nowrap">（マリンワーカー事業）</span></span></div>
 <div class="kpi"><span class="kpi-l">事業を続けた年数</span><span class="kpi-v en">17<small>年度</small></span><span class="kpi-n">2009〜2025年度</span></div>
 <div class="kpi"><span class="kpi-l">2025年度の回収量</span><span class="kpi-v en">28<small>m³</small></span><span class="kpi-n">5地点・専門清掃と環境教育の合計</span></div>
 <div class="kpi"><span class="kpi-l">2025年度の環境教育参加者</span><span class="kpi-v en">93<small>人</small></span><span class="kpi-n">延べ人数／地域住民・大学生・中学生</span></div>
@@ -386,9 +383,9 @@ figure:hover .photo img{transform:scale(1.025)}
 <div class="pc-head"><h2 id="pc-title">このページについてのご相談</h2><span class="en">CONTACT</span></div>
 <p class="pc-lead">海ごみのデータについてのご質問や、取材・連携のご相談をお気軽にお寄せください。</p>
 <div class="pc-grid">
-<a class="pc-card" href="index.html?inq=%E7%8F%BE%E5%9C%B0%E8%AA%BF%E6%9F%BB%E3%83%BB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%83%AF%E3%83%BC%E3%82%AF&amp;from=data#contact"><span class="pc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span><span class="pc-t">お問い合わせ</span><span class="pc-x">ご相談の内容に合わせて、BOISSのスタッフがお返事します。</span><span class="pc-a">フォームへ →</span></a>
-<a class="pc-card" href="companies.html"><span class="pc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg></span><span class="pc-t">企業・団体の方へ</span><span class="pc-x">CSR・社員研修・ワーケーションなど、小笠原での連携をご提案します。</span><span class="pc-a">ご案内を見る →</span></a>
-<a class="pc-card" href="index.html?inq=%E5%AF%84%E4%BB%98%E3%83%BB%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&amp;from=data#contact"><span class="pc-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="pc-t">寄付で応援する</span><span class="pc-x">海ごみの回収や環境教育など、島の自然を守る活動を支えてください。</span><span class="pc-a">寄付について問い合わせる →</span></a>
+<a class="pc-card" href="index.html?inq=%E7%8F%BE%E5%9C%B0%E8%AA%BF%E6%9F%BB%E3%83%BB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%83%AF%E3%83%BC%E3%82%AF&amp;from=data#contact"><span class="pc-t">お問い合わせ</span><span class="pc-x">ご相談の内容に合わせて、BOISSのスタッフがお返事します。</span><span class="pc-a">フォームへ →</span></a>
+<a class="pc-card" href="companies.html"><span class="pc-t">企業・団体の方へ</span><span class="pc-x">CSR・社員研修・ワーケーションなど、小笠原での連携をご提案します。</span><span class="pc-a">ご案内を見る →</span></a>
+<a class="pc-card" href="index.html?inq=%E5%AF%84%E4%BB%98%E3%83%BB%E6%94%AF%E6%8F%B4%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&amp;from=data#contact"><span class="pc-t">寄付で応援する</span><span class="pc-x">海ごみの回収や環境教育など、島の自然を守る活動を支えてください。</span><span class="pc-a">寄付について問い合わせる →</span></a>
 </div>
 </div>
 </section>
@@ -444,5 +441,6 @@ w.querySelectorAll('.bar').forEach(function(g){g.addEventListener('mouseenter',s
 document.querySelectorAll('.hb').forEach(function(h){h.title=h.getAttribute('data-tip');});})();
 </script>
 <script src="js/data-motion.js" defer></script>
+<script src="js/line-breaks.js" defer></script>
 </body>
 </html>
