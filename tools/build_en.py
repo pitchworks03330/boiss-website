@@ -54,7 +54,7 @@ s=s.replace('content="ja_JP"','content="en_US"')
 s=re.sub(r'(src|href)="(images/|js/)',r'\1="../\2',s)
 s=re.sub(r"url\((['\"]?)images/",r"url(\1../images/",s)
 s=re.sub(r'data-image="images/','data-image="../images/',s)
-for p in ['umigomi.html','insects.html','chisan.html','sports.html','data.html','companies.html','databank.html','thanks.html']:
+for p in ['karatsu-report.html','umigomi.html','insects.html','chisan.html','sports.html','data.html','companies.html','databank.html','thanks.html']:
     s=s.replace(f'href="{p}',f'href="../{p}')
 s=s.replace('href="index.html','href="./')
 # language switch: EN -> 日本語
